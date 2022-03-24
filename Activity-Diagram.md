@@ -14,6 +14,7 @@ Berikut dilampirkan activity diagram dari setiap fitur yang ada :
 9. List relawan
 ![List Relawan](https://user-images.githubusercontent.com/43808379/159873077-10a20ecd-f1f2-454f-a25a-82766ca0adf3.png)
 10. Form relawan
+![Completing an Assignment (1)](https://user-images.githubusercontent.com/43808379/159873510-3b07b73c-10e4-41a2-90bd-a656371be132.png)
 11. Customer service
 12. Berita 
 ![Berita](https://user-images.githubusercontent.com/92071422/159871182-63cfc756-5708-46f0-8691-6de6da0cd52e.png)
