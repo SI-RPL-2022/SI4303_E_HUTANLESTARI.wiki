@@ -12,6 +12,7 @@ Berikut dilampirkan activity diagram dari setiap fitur yang ada :
 ![Activity diagram Sumbangan FF RPL proposal 1](https://user-images.githubusercontent.com/92033843/159869910-3f0b3c49-dc7a-488f-b0ea-e6b8c068993c.jpg)
 8. Searching
 9. List relawan
+![List Relawan](https://user-images.githubusercontent.com/43808379/159873077-10a20ecd-f1f2-454f-a25a-82766ca0adf3.png)
 10. Form relawan
 11. Customer service
 12. Berita 
