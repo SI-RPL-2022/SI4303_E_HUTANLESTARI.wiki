@@ -25,4 +25,3 @@ Berikut dilampirkan activity diagram dari setiap fitur yang ada :
 ![Blog](https://user-images.githubusercontent.com/76657376/159870971-1e47dc29-f5da-43ca-894f-3e2e0c96a2bd.jpg)
 
 
-
