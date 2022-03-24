@@ -1,6 +1,7 @@
 Berikut dilampirkan activity diagram dari setiap fitur yang ada : 
 
-1. Donasi 
+1. Donasi
+
 2. Informasi kehutanan 
 3. Campaign
 4. Login, logout, registrasi
