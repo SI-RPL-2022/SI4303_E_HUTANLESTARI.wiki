@@ -6,7 +6,9 @@ Berikut dilampirkan activity diagram dari setiap fitur yang ada :
 ![Untitled (1)](https://user-images.githubusercontent.com/92246779/159972348-bf72eeb4-b815-4e0c-9a2c-b8e2adab5836.png)
 3. Campaign
 ![Untitled (2)](https://user-images.githubusercontent.com/92246779/159972402-248ce56a-c385-4e70-8db5-497b4ed7a90f.png)
-4. Login, logout, registrasi
+4. Login dan registrasi
+![Untitled (3)](https://user-images.githubusercontent.com/92246779/160325069-3ca89f5c-405d-467f-8291-9f4a35b89117.png)
+
 5. Dashboard admin 
 ![Activity diagram Dashboard AdminRPL proposal 1](https://user-images.githubusercontent.com/92033843/159869839-89150268-6a2a-4c9d-8184-ef9b1ec9683f.jpg)
 6. Dashboard user 
