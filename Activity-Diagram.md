@@ -24,6 +24,8 @@ Berikut dilampirkan activity diagram dari setiap fitur yang ada :
 12. Tentang kami 
 ![Tentang kami (1)](https://user-images.githubusercontent.com/92071422/159871280-799c3c96-ae8b-4a01-a98a-bb0b7692ac3c.png)
 13. Setting
+![setting](https://user-images.githubusercontent.com/76657376/165140567-ff9fd6a3-4bbc-4f05-878c-c25307df0c74.jpg)
+
 14. Feedback 
 ![feedback](https://user-images.githubusercontent.com/92071422/159871237-5b938fc6-2200-4cad-bd0a-918482bafa82.png)
 15. Blog
